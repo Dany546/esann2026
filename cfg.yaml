@@ -1,0 +1,19 @@
+model:
+  blocks_down: [2, 2, 2, 2]
+  blocks_up: [2, 2, 2, 2]
+  init_filters: 64
+  max_filters: 320
+  dropout_prob: 0.0
+  res_dropout_prob: 0.0
+  res_dropout_prob_recon: 0.0
+  recon: False
+  skip_mode: "concat"
+  instance: True
+  detach_recon: True
+
+bs: 4
+random_seed: 1144910809
+dataset: Brats
+CHECKPOINT: True
+recon_only: False
+model_eval: Brats
